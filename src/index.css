@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  
+  --color-traffic-red: #FF3B30;
+  --color-traffic-yellow: #FFD60A;
+  --color-traffic-green: #34C759;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-black text-white font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .minimal-card {
+    @apply bg-[#111111] border border-[#222222] rounded-2xl shadow-lg;
+  }
+}
